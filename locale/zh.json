@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CommandCode 会话请求头",
+    "description": "为 llm-pi-ai 上的 CommandCode 渠道自动补 CommandCode-Session-Id 请求头，优先复用当前 DSH 会话 ID。"
+  }
+}

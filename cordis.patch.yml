@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-commandcode-session
+      name: '@local/dsh-commandcode-session'

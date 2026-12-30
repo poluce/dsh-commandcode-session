@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CommandCode session header",
+    "description": "Adds CommandCode-Session-Id to CommandCode requests on llm-pi-ai, reusing each DSH conversation's session ID."
+  }
+}
